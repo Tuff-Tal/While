@@ -8,7 +8,7 @@ public class Notas {
 
 		Scanner ippo = new Scanner(System.in);
 
-		int alunos = 0,  soma = 0, prox = 0, nota = 0;
+		int alunos = 0, soma = 0, prox = 0, nota = 0;
 		double media = 0;
 		String escolha;
 		String n1 = "a", n2 = "b", n3 = "c", n4 = "d", n5 = "e", n6 = "e", n7 = "d", n8 = "c", n9 = "b", n10 = "a";
@@ -33,6 +33,7 @@ public class Notas {
 				while (prox == 1) {
 
 					alunos++;
+					nota = 0;
 
 					System.out.println("Informe as respostas das questões da prova:");
 					System.out.println("Digite a resposta da 1:");
@@ -58,35 +59,45 @@ public class Notas {
 
 					if (r1.equals(n1)) {
 						nota++;
+						soma++;
 					}
 
 					if (r2.equals(n2)) {
 						nota++;
+						soma++;
 					}
 					if (r3.equals(n3)) {
 						nota++;
+						soma++;
 					}
 					if (r4.equals(n4)) {
 						nota++;
+						soma++;
 					}
 					if (r5.equals(n5)) {
 						nota++;
+						soma++;
 					}
 					if (r6.equals(n6)) {
 						nota++;
+						soma++;
 					}
 					if (r7.equals(n7)) {
 						nota++;
+						soma++;
 					}
 					if (r8.equals(n8)) {
 						nota++;
+						soma++;
 					}
 					if (r9.equals(n9)) {
 						nota++;
+						soma++;
 					}
 					if (r10.equals(n10)) {
 						nota++;
-						soma = +nota;
+						soma++;
+						System.out.println("Sua nota é: " + nota);
 					}
 					prox--;
 					media = soma / alunos;
